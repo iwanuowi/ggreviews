@@ -2,13 +2,11 @@
 
 A full-stack web platform where gamers post reviews, upload images and discuss games through comments. Built with React on the front end and a Node.js + Express API backed by MongoDB.
 
-<!-- SCREENSHOTS: upload images to the repo (e.g. a "screenshots" folder) and replace the lines below -->
-<!--
 <p align="center">
-  <img src="screenshots/games.png" width="45%" alt="Games page" />
-  <img src="screenshots/review.png" width="45%" alt="Review page" />
+  <img src="screenshots/home.png" width="49%" alt="GGReviews games page" />
+  <img src="screenshots/game.png" width="49%" alt="Game page with player reviews" />
 </p>
--->
+<p align="center"><sub>Screenshots use sample demo data.</sub></p>
 
 ## ✨ Features
 
